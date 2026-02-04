@@ -1,0 +1,108 @@
+#page-top h1 {
+    text-align: center;
+    color:black;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+}
+
+#page-top {
+    background-image: linear-gradient(to right, brown, orange,pink);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#page-top form{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+
+#page-top input[type="text"] {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    
+}
+
+
+.task-input:hover{
+    color:brown;
+}
+
+#page-top button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+   background-image: linear-gradient(to left,brown,orange);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+
+body{
+    background-image: url(https://i.pinimg.com/1200x/7d/66/04/7d6604111a2fb44b73a4bc8b643e479d.jpg);
+}
+
+
+
+   
+#main-content{
+    padding: 0 0 20px;
+    background-image: linear-gradient(to right, white);
+    border-radius: 10px;
+}
+
+
+
+.delete{
+   color: red;
+}
+
+#task-list li{
+    justify-content: space-between;
+    display: flex;
+}
+
+
+#search-book input{
+     width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#search-book {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+#search-book button{
+    background-image:linear-gradient(to left,brown,orange);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-style: italic;
+}
+
+#main-content{
+    text-align: center;
+    font-style: italic;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+#tasklist {
+    
+    color: darkorange;
+}
